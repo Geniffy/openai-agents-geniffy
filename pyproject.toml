@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "openai-agents-geniffy"
-version = "0.2.0"
+version = "0.2.1"
 description = "Geniffy for the OpenAI Agents SDK: a memory of each of your users, for any agent. Memory in the instructions, and tools."
 readme = "README.md"
 requires-python = ">=3.10"

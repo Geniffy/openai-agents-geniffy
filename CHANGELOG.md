@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.1
+
+- The model is told its conversation is kept, so it no longer tells the user it can't remember things in the very turn
+  that is being saved.
+
 ## 0.2.0
 
 - **The briefing.** Before each model call the instructions get the user's briefing: where things stand, what is

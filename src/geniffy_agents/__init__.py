@@ -12,4 +12,4 @@ from .memory import DEFAULT_INSTRUCTIONS, GeniffyMemory
 from .tools import geniffy_tools
 
 __all__ = ["GeniffyMemory", "geniffy_tools", "DEFAULT_INSTRUCTIONS"]
-__version__ = "0.2.0"
+__version__ = "0.2.1"
